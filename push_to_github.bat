@@ -15,20 +15,21 @@ echo Adding all project files...
 %GIT_BIN% add .
 
 echo Committing files...
-%GIT_BIN% commit -m "feat: Phoenix/NBT Master Game Franchise with 100%% attachment integrity"
+%GIT_BIN% commit -m "feat: Phoenix Sovereign Reality V2.0 Futuristic UI with 100% integrity"
 
 echo Setting main branch...
 %GIT_BIN% branch -M main
 
 echo Setting GitHub remote URL...
-%GIT_BIN% remote add origin https://github.com/abhijithyo9897-ux/added-bharat-next-big-game-phoenix--INfra.git
+%GIT_BIN% remote add origin https://github.com/abhijithyo9897-ux/phoenix-v-n.git
 
 echo Pushing codebase to GitHub...
 %GIT_BIN% push -u origin main
 
 echo.
 echo ===================================================
-echo DONE! Check https://github.com/abhijithyo9897-ux/added-bharat-next-big-game-phoenix--INfra
+echo DONE! Check https://github.com/abhijithyo9897-ux/phoenix-v-n
 echo ===================================================
 pause
+
 
